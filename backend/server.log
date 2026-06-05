@@ -1,0 +1,16 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\shami\\OneDrive\\Desktop\\roles\\avpmas-solo\\backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [46820] using WatchFiles
+Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+INFO:     Started server process [40108]
+INFO:     Waiting for application startup.
+{"timestamp": "2026-06-04T18:40:52.146121", "level": "INFO", "logger": "AVPMAS", "message": "AVPMAS V2 API Starting Up...", "module": "main", "funcName": "startup_event"}
+{"timestamp": "2026-06-04T18:40:52.146121", "level": "INFO", "logger": "AVPMAS", "message": "Connecting to ChromaDB Memory Systems...", "module": "main", "funcName": "startup_event"}
+INFO:     Application startup complete.

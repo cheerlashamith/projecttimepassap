@@ -1,0 +1,7 @@
+feeds:
+  - url: "https://news.ycombinator.com/rss"
+    name: "Hacker News"
+  - url: "https://techcrunch.com/feed/"
+    name: "TechCrunch"
+  - url: "https://www.theverge.com/rss/index.xml"
+    name: "The Verge"
